@@ -40,10 +40,10 @@ def rules_shellspec_dependencies():
     maybe(
         http_archive,
         name = "bazel_lib",
-        sha256 = "10599b11061eb630c81c7c3f4662f98bc70504cf9e0b4b97c948dea092919135",
-        strip_prefix = "bazel-lib-3.8.1",
+        sha256 = "c7a13f6c76d0615aa743610227cdca3575eeaaa1949a03cf54b40fbaf18cd8a3",
+        strip_prefix = "bazel-lib-3.9.0",
         urls = [
-            "https://github.com/aspect-build/bazel-lib/releases/download/v3.8.1/bazel-lib-v3.8.1.tar.gz",
+            "https://github.com/aspect-build/bazel-lib/releases/download/v3.9.0/bazel-lib-v3.9.0.tar.gz",
         ],
     )
 
